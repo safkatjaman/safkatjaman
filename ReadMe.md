@@ -10,7 +10,7 @@ I am currently working on Software Engineering<br>I am looking to collaborate on
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=safkatjaman&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=safkatjaman&theme=blue-green&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=safkatjaman&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=safkatjaman&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact&hide=jupyter%20notebook)
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=safkatjaman&theme=discord&no-frame=false&no-bg=true&margin-w=4)
